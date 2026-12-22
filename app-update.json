@@ -1,7 +1,7 @@
 {
-  "version": "1.1.41",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/kesslergpt-dev/tymdulce-releases1/releases/download/apk-41/app-debug.apk",
-  "sha256": "d73af497b09d67fcf9260fc0a1cd0c4bc3fa9e4592374d527b5d119dc26f5dc4",
+  "version": "1.1.42",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/kesslergpt-dev/tymdulce-releases1/releases/download/apk-42/app-debug.apk",
+  "sha256": "1914e75917d0e170a76a0027ca47314144a9bbde74eb9d45f340d30f33d864c8",
   "releaseNotes": "Actualización de TyM Dulce para Android."
 }
